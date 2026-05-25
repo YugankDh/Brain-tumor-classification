@@ -52,7 +52,7 @@ def predict():
     })
 
 if __name__ == '__main__':
-    app.run(port=5500)
+    app.run(host='0.0.0.0',port=7860)
     # server = Server(app.wsgi_app)
     # server.watch('templates/index.html','static/style.css')
     # server.serve(port=5500)
