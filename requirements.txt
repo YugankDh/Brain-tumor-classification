@@ -1,4 +1,4 @@
 flask
-tflite-runtime
+tensorflow
 numpy
 gunicorn
